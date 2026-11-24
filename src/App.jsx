@@ -17,6 +17,7 @@ import Explore from './Components/Explore/Explore'
 import BlockPage from './Components/Pages/BlockPage/BlockPage'
 import List from './Components/Pages/BlockPage/List'
 import Course from './Components/Pages/Courses/Course'
+import CourseDetails from './Components/Pages/CourseDetails/CourseDetails'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -42,7 +43,7 @@ function App() {
       />
       <Route path="/block" element={<BlockPage />} />
       <Route path="/course" element={<Course />} />
-      {/* <Route path="/course" element={<Category />} /> */}
+      <Route path="/courseDetails" element={<CourseDetails />} />
     </Routes>
   )
 }
