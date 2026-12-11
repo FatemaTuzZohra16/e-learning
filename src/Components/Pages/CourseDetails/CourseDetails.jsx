@@ -8,17 +8,90 @@ import { FaSun } from "react-icons/fa";
 import { FaCamera } from "react-icons/fa";
 import { FaFileAlt } from "react-icons/fa";
 import { BiSortUp } from "react-icons/bi";
+import { FaTwitter } from "react-icons/fa";
+import { FaFacebook } from "react-icons/fa";
+import { FaYoutube } from "react-icons/fa";
+import { FaInstagram } from "react-icons/fa";
+import { RiTelegram2Fill } from "react-icons/ri";
+import { IoLogoWhatsapp } from "react-icons/io";
+import { FaStar } from "react-icons/fa";
+import line from '../../../assets/line.png'
+import logoWemen from '../../../assets/logoWemen.png'
 
 const CourseDetails = () => {
   return (
     <div>
       <Navbar2 />
+      <div className='relative mt-[32px]'>
+        <img src={chero} alt="" />
+      </div>
         <Container>
-            <div className='relative mt-[32px]'>
-                <img src={chero} alt="" />
-                <div className="main">
-                  <div className="left"></div>
-                  <div className="right absolute bg-white pt-[30px] px-[29px] rounded-[20px]">
+            <div>
+                <div className="main flex gap-8 relative">
+                  <div className="left max-w-[58%] mt-[60px]">
+                    <div className='flex gap-[50px] items-center mb-[83px]'>
+                      <p className='max-w-[200px] max-h-[63px] rounded-[12px] bg-[#E5E5E5] hover:bg-[#49BBBD] py-4 px-[50px] font-Poppins font-bold text-[20px] leading-auto hover:text-white'>Overview</p>
+                      <p className='max-w-[200px] max-h-[63px] rounded-[12px] bg-[#E5E5E5] hover:bg-[#49BBBD] py-4 px-[50px] font-Poppins font-bold text-[20px] leading-auto hover:text-white'>Overview</p>
+                      <p className='max-w-[200px] max-h-[63px] rounded-[12px] bg-[#E5E5E5] hover:bg-[#49BBBD] py-4 px-[50px] font-Poppins font-bold text-[20px] leading-auto hover:text-white'>Overview</p>
+                      <p className='max-w-[200px] max-h-[63px] rounded-[12px] bg-[#E5E5E5] hover:bg-[#49BBBD] py-4 px-[50px] font-Poppins font-bold text-[20px] leading-auto hover:text-white'>Overview</p>
+                    </div>
+                    <div className='bg-[#E2F0FF] rounded-[20px] p-[50px]'>
+                      <div className='flex justify-between'>
+                        <div className="left bg-white py-6 px-12 rounded-[20px] text-center">
+                          <h2 className='font-Poppins font-semibold text-[30px] leading-auto tracking-[2%] text-[#959595]'>4 out of 5</h2>
+                          <div className="stars flex justify-center items-center gap-2 text-[#FDB022] py-6">
+                            <FaStar />
+                            <FaStar />
+                            <FaStar />
+                            <FaStar />
+                            <FaStar />                            
+                          </div>
+                          <p className='font-Poppins text-[20px] leading-auto tracking-[2%] text-[#959595]'>Top Raiting</p>
+                        </div>
+                        <div className="right">
+                          <div className='flex gap-[12px] items-center'>
+                            <p className='font-Poppins text-[20px] leading-auto tracking-[2%] text-[#959595] pb-3'>5 Stars</p>
+                            <img src={line} alt="" />
+                          </div>
+                          <div className='flex gap-[12px] items-center'>
+                            <p className='font-Poppins text-[20px] leading-auto tracking-[2%] text-[#959595] pb-3'>4 Stars</p>
+                            <img src={line} alt="" />
+                          </div>
+                          <div className='flex gap-[12px] items-center'>
+                            <p className='font-Poppins text-[20px] leading-auto tracking-[2%] text-[#959595] pb-3'>3 Stars</p>
+                            <img src={line} alt="" />
+                          </div>
+                          <div className='flex gap-[12px] items-center'>
+                            <p className='font-Poppins text-[20px] leading-auto tracking-[2%] text-[#959595] pb-3'>2 Stars</p>
+                            <img src={line} alt="" />
+                          </div>
+                          <div className='flex gap-[12px] items-center'>
+                            <p className='font-Poppins text-[20px] leading-auto tracking-[2%] text-[#959595]'>1 Stars</p>
+                            <img src={line} alt="" />
+                          </div>
+                        </div>
+                      </div>
+                      <div>
+                        <div className="flex justify-between pt-[66px] pb-[22px]">
+                          <div className="flex gap-4">
+                            <img src={logoWemen} alt="" />
+                          <div>
+                            <h4 className='font-Poppins font-medium text-[18px] leading-auto tracking-[2%]'>Lina</h4>
+                            <div className="stars flex justify-center items-center gap-2 text-[#FDB022] pt-2">
+                            <FaStar />
+                            <FaStar />
+                            <FaStar />
+                            <FaStar />
+                            <FaStar />                            
+                          </div>
+                          </div>
+                          </div>
+                          <p className='font-Poppins font-medium text-[14px] leading-[180%] tracking-[2%] text-[#696984]'>3 Month</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="right max-w-[38%] absolute top-[-316px] left-[980px] bg-white pt-[30px] px-[29px] rounded-[20px]">
                     <img src={c1} alt="" />
                     <div className='flex justify-between items-center mt-5'>
                       <h2 className='font-Poppins font-semibold text-[45px] leading-auto tracking-[2%]'>$49.65</h2>
@@ -26,8 +99,8 @@ const CourseDetails = () => {
                       <p className='font-Poppins font-semibold text-[28px] leading-auto tracking-[2%] text-[#828282]'>50% Off</p>
                     </div>
                     <p className='font-Poppins font-semibold text-[20px] leading-auto tracking-[2%] text-[#49BBBD] text-center'>11 hour left at this price</p>
-                    <div className='bg-[#49BBBD] rounded-[12px]'>
-                      <Link to='/'  className='font-Poppins font-bold text-[20px] leading-auto py-4 px-[177px] pt-9 pb-5 mb-5'>Buy Now</Link>
+                    <div className='bg-[#49BBBD] rounded-[12px] my-8'>
+                      <Link to='/'  className='font-Poppins font-bold text-[20px] leading-auto py-4 flex justify-center'>Buy Now</Link>
                     </div>
                       <div className='border text-[#8E8EA3]'></div>
                       <div>
@@ -58,6 +131,26 @@ const CourseDetails = () => {
                       </div>
                       <div className='border text-[#8E8EA3]'></div>
                       <h2 className='font-Poppins font-semibold text-[30px] leading-auto tracking-[2%] py-10'>Share this course</h2>
+                      <div className="icons flex gap-6">
+                        <div className='w-8 h-8 bg-[#696984] text-white rounded-full flex justify-center items-center hover:bg-[#FF0000]'>
+                          <FaTwitter  size={16}/>
+                        </div>
+                        <div className='w-8 h-8 bg-[#696984] text-white rounded-full flex justify-center items-center hover:bg-[#FF0000]'>
+                          <FaFacebook  size={16}/>
+                        </div>
+                        <div className='w-8 h-8 bg-[#696984] text-white rounded-full flex justify-center items-center hover:bg-[#FF0000]'>
+                          <FaYoutube  size={16}/>
+                        </div>
+                        <div className='w-8 h-8 bg-[#696984] text-white rounded-full flex justify-center items-center hover:bg-[#FF0000]'>
+                          <FaInstagram  size={16}/>
+                        </div>
+                        <div className='w-8 h-8 bg-[#696984] text-white rounded-full flex justify-center items-center hover:bg-[#FF0000]'>
+                          <RiTelegram2Fill  size={16}/>
+                        </div>
+                        <div className='w-8 h-8 bg-[#696984] text-white rounded-full flex justify-center items-center hover:bg-[#FF0000]'>
+                          <IoLogoWhatsapp  size={16}/>
+                        </div>
+                      </div>
                   </div>
                 </div>
             </div>
