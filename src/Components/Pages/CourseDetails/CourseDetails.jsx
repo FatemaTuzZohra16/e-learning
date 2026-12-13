@@ -17,18 +17,22 @@ import { IoLogoWhatsapp } from "react-icons/io";
 import { FaStar } from "react-icons/fa";
 import line from '../../../assets/line.png'
 import logoWemen from '../../../assets/logoWemen.png'
+import Articles from '../BlockPage/Articles'
+import Classroom from '../../Classroom/Classroom'
+import Education from './Education'
+import Footer from '../../Footer/Footer'
 
 const CourseDetails = () => {
   return (
     <div>
       <Navbar2 />
-      <div className='relative mt-[32px]'>
+      <div className='relative mt-[32px] mb-[100px]'>
         <img src={chero} alt="" />
       </div>
         <Container>
             <div>
-                <div className="main flex gap-8 relative">
-                  <div className="left max-w-[58%] mt-[60px]">
+                <div className="main flex gap-5 relative">
+                  <div className="left max-w-[65%] mt-[60px]">
                     <div className='flex gap-[50px] items-center mb-[83px]'>
                       <p className='max-w-[200px] max-h-[63px] rounded-[12px] bg-[#E5E5E5] hover:bg-[#49BBBD] py-4 px-[50px] font-Poppins font-bold text-[20px] leading-auto hover:text-white'>Overview</p>
                       <p className='max-w-[200px] max-h-[63px] rounded-[12px] bg-[#E5E5E5] hover:bg-[#49BBBD] py-4 px-[50px] font-Poppins font-bold text-[20px] leading-auto hover:text-white'>Overview</p>
@@ -36,7 +40,7 @@ const CourseDetails = () => {
                       <p className='max-w-[200px] max-h-[63px] rounded-[12px] bg-[#E5E5E5] hover:bg-[#49BBBD] py-4 px-[50px] font-Poppins font-bold text-[20px] leading-auto hover:text-white'>Overview</p>
                     </div>
                     <div className='bg-[#E2F0FF] rounded-[20px] p-[50px]'>
-                      <div className='flex justify-between'>
+                      <div className='flex justify-between gap-5'>
                         <div className="left bg-white py-6 px-12 rounded-[20px] text-center">
                           <h2 className='font-Poppins font-semibold text-[30px] leading-auto tracking-[2%] text-[#959595]'>4 out of 5</h2>
                           <div className="stars flex justify-center items-center gap-2 text-[#FDB022] py-6">
@@ -77,13 +81,27 @@ const CourseDetails = () => {
                             <img src={logoWemen} alt="" />
                           <div>
                             <h4 className='font-Poppins font-medium text-[18px] leading-auto tracking-[2%]'>Lina</h4>
-                            <div className="stars flex justify-center items-center gap-2 text-[#FDB022] pt-2">
+                            <div className="stars flex items-center gap-2 text-[#FDB022] pt-2">
                             <FaStar />
                             <FaStar />
                             <FaStar />
                             <FaStar />
                             <FaStar />                            
                           </div>
+                          <p className='font-Poppins text-[20px] leading-[180%]
+                          tracking-[2%] text-[#696984] pt-[34px] pb-[22px]'>Class, launched less than a year ago by Blackboard co-founder Michael Chasen, integrates exclusively...</p>
+                          <div className='border border-[#696984]'></div>
+                          </div>
+                          </div>
+                          <p className='font-Poppins font-medium text-[14px] leading-[180%] tracking-[2%] text-[#696984]'>3 Month</p>
+                        </div>
+                        <div className="flex justify-between pt-[24px]">
+                          <div className="flex gap-4">
+                            <img src={logoWemen} alt="" />
+                          <div>
+                            <h4 className='font-Poppins font-medium text-[18px] leading-auto tracking-[2%]'>Lina</h4>
+                          <p className='font-Poppins text-[20px] leading-[180%]
+                          tracking-[2%] text-[#696984] pt-[34px] pb-[22px]'>Class, launched less than a year ago by Blackboard co-founder Michael Chasen, integrates exclusively...</p>
                           </div>
                           </div>
                           <p className='font-Poppins font-medium text-[14px] leading-[180%] tracking-[2%] text-[#696984]'>3 Month</p>
@@ -91,7 +109,7 @@ const CourseDetails = () => {
                       </div>
                     </div>
                   </div>
-                  <div className="right max-w-[38%] absolute top-[-316px] left-[980px] bg-white pt-[30px] px-[29px] rounded-[20px]">
+                  <div className="right max-w-[35%] absolute top-[-316px] left-[980px] bg-white pt-[30px] px-[29px] rounded-[20px]">
                     <img src={c1} alt="" />
                     <div className='flex justify-between items-center mt-5'>
                       <h2 className='font-Poppins font-semibold text-[45px] leading-auto tracking-[2%]'>$49.65</h2>
@@ -155,6 +173,10 @@ const CourseDetails = () => {
                 </div>
             </div>
         </Container>
+        <Articles title="Marketing Articles" />
+        <Classroom />
+        <Education />
+        <Footer />
     </div>
   )
 }
